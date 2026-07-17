@@ -1,0 +1,23 @@
+# Segredos — NUNCA versionar a API Key
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# SO / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Logs e temporários
+*.log
+*.tmp
